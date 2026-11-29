@@ -1,8 +1,6 @@
 const form = document.forms[0];
 let date = new Date();
 let vardt=date.toISOString().slice(0, 19).replace('T', ' ');
-
-console.log(vardt);
 let response;
 let rdata;
 let sdata;
@@ -43,7 +41,6 @@ function getdata(){
     data.Location =document.getElementById("ibLocat").value;
     data.Scale= scale;
     data.Urgency= urgency
-    console.log("data got")
 }
 function submitdata(){
     let url = "../script/sqlcatch.php"
@@ -51,7 +48,12 @@ function submitdata(){
     let xhr = new XMLHttpRequest();
     xhr.onreadystatechange = function() {
       if(xhr.readyState == 4 && xhr.status == 200){
-            document.getElementById("tester").innerText=this.responseText;
+            let docresponse=this.responseText;
+              if (docresponse =="0") {
+                      form.alert("An error occured, please try again another time.")
+              }else{
+                      window.close()
+              }
         }
     };
     xhr.open("POST",url, true)
@@ -59,21 +61,3 @@ function submitdata(){
         xhr.send(JSON.stringify(data));
         console.log(xhr.responseText);
 };
-async function trynew(){
-    try{
-            response = await fetch("../test.txt");
-            rdata = await response;
-            sdata = await response.responseText;
-            if (!rdata.ok){
-                console.error("Test failed : ",error);
-            }
-            else{
-                console.log(rdata);
-                console.log(sdata);
-                document.getElementById("tester").textContent=sdata;
-            }
-    }
-    catch (error){
-        console.error("Test failed : ",error);
-    }
-}
