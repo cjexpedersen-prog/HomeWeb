@@ -5,6 +5,7 @@
     background-size: cover;
     background-position: center;
     font-size: 1em;
+    display:flex;
 }
 main{
     display :flex;
