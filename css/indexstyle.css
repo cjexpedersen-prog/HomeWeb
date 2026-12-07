@@ -25,7 +25,7 @@ h1{
 }
 
 .filters{
-    color:#F2EDD0
+    color:#F2EDD0;
     display: flex;
     justify-content : center;
 }
