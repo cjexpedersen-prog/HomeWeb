@@ -21,32 +21,12 @@
             <div id="header">
                 <h1>I want to...</h1>
             </div>
-            <div class="filters">
-                <label id="filter-label">Search Function: </label>
-                <select id="searchf" name="searchf" aria-label="Search Function" onchange="functionChange(Number(this.value))">
-                    <option value="2" selected>Search product by keyword</option>
-                    <option value="3">Filter product by category and price ceiling</option>
-                    <option value="4">Find markets by city and show their operating hours</option>
-                    <option value="5">List vendors at a chosen market ID</option>
-                    <option value="8">Display the line items and extended price of a specific order</option>
-                </select>
-            </div>
             <!--searchbox div -->
-            <div id="qbox">
-             <div class="search-row"><input type="text" id="query" placeholder="Keyword search"></input><button id="func2b" onClick="getdata(2)">Search</button></div>
-            </div>
              <!--buttons div -->
             <div class="report-buttons">
                 <button type="button" onclick='window.open("/html/ticketmainpage.html")'>View Tickets</button>
                 <button type="button" onclick='window.open("/html/ticketbuildpage.html")'>Submit a Ticket</button>
-                <button type="button" onclick='window.open("/html/financesystem.html")'>View House Finances</button> <!--
-                <button type="button" onclick="getdata(9)">View Order Totals</button>
-                <button type="button" onclick="getdata(10)">View Vendor Revenue</button>
-                <button type="button" onclick="getdata(11)">View Total Paid Sales by Market</button>
-                <button type="button" onclick="getdata(12)">View Best-Sellers by Quantity</button>
-                <button type="button" onclick="getdata(13)">View Order Counts By Status</button>
-                <button type="button" onclick="getdata(14)">View Daily Revenue Trends</button>
-                <button type="button" onclick="getdata(15)">View Product and Stock Units by Vendor</button>-->
+                <button type="button" onclick='window.open("/html/financesystem.html")'>View House Finances</button>
             </div>
         </div>
 
@@ -61,5 +41,4 @@
 </main>
 <!--Style and Script Sheets-->
 <link rel="stylesheet" href="../css/indexstyle.css">
- <script src="/js/indexscript.js"></script>
 </html>
