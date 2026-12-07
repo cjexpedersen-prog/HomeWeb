@@ -6,6 +6,9 @@
     background-position: center;
     font-size: 1em;
 }
+main{
+    display :flex;
+}
 body{
     display:table;
 }
