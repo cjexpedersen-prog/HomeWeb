@@ -1,7 +1,7 @@
 .mainpage{
     justify-content: center;
     text-align: center;
-    background-color: #F2EDD0;
+    background:rgb(31, 28, 28);
     background-size: cover;
     background-position: center;
     font-size: 1em;
@@ -13,7 +13,7 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    background-color: #BF544B;
+    background:rgb(31, 28, 28);
     margin-right: 10px;
     margin-left: 10px;
     height: 50%;
@@ -22,6 +22,7 @@ body{
 h1{
     color: #F2EDD0;
     font-size: 5em;
+     margin-top:3vw ;
 }
 
 .filters{
@@ -30,60 +31,7 @@ h1{
     justify-content : center;
 }
 
-#qbox{
-    align-content:end;
-    width: auto;
-}
 
-#qbox .search-row {
-    display: flex;
-    width: 92%;
-    margin-inline: auto;
-}
-
-#qbox .search-row > input,
-#qbox .search-row > button {
-    box-sizing: border-box;
-    height: 40px;
-    margin: 1px;
-}
-
-#qbox .search-row > #query {
-    flex: 1;
-    width: 0;
-    min-width: 0;
-}
-
-#qbox .search-row > #maxp {
-    width: 100px;
-    flex-shrink: 0;
-}
-
-#qbox .search-row > button {
-    width: clamp(100px, 20%, 200px);
-    flex-shrink: 0;
-}
-
-#qbox .id-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#qbox .id-row > input,
-#qbox .id-row > button {
-    box-sizing: border-box;
-    height: 40px;
-    margin: 1px;
-}
-
-#qbox .id-row > input {
-    width: 90px;
-}
-
-#qbox .id-row > button {
-    width: 200px;
-}
 
 .report-buttons {
     display: flex;
@@ -113,17 +61,6 @@ h1{
     background-color: #1e482d;
 }
 
-#query{
-    width: 50vw;
-    min-width: fit-content;
-    height: 3em;
-}
-
-.price-label{
-    display: block;
-    margin-top: 6px;
-}
-
 #header{
     display: flex;
     justify-content:space-around;
@@ -131,43 +68,6 @@ h1{
     margin: 3vw;
     min-width: fit-content;
     font-size: 1.5em;
-}
-#submit{
-    display: flex;
-    justify-content: right;
-}
-#sticketlink{
-    background: gray;
-    cursor: pointer;
-    height:5em;
-    width: 8em;
-    font-weight: bold;
-    min-width: fit-content;
-    min-height: fit-content;
-    margin: 1vw;
-}
-
-#ticketlink:hover{
-    background: white;
-}
-.ResultH{
-    color: yellowgreen;
-    visibility: hidden;
-}
-#ResultL{
-    width: 100vw;
-    padding-top:1em;
-}
-#lresults{
-    display:flex;
-    justify-content:center;
-}
-h1{
- margin-top:3vw ;
-}
-
-#uRlowL,#uRlow{
-    
 }
 table, td{
     border:2px solid black;
@@ -180,9 +80,4 @@ tr{
 button{
     width: 15em;
     height: 3em;
-}
-.ibox{
-    display: flex;
-    width: 95vw;
-    field-sizing: content;
 }
