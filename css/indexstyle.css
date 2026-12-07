@@ -26,6 +26,8 @@ h1{
 
 .filters{
     color:#F2EDD0
+    display: flex;
+    justify-content : center;
 }
 
 #qbox{
@@ -144,10 +146,7 @@ h1{
     min-height: fit-content;
     margin: 1vw;
 }
-.filters{
-    display : 'flex';
-    justify-content : 'center';
-}
+
 #ticketlink:hover{
     background: white;
 }
