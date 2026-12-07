@@ -144,6 +144,10 @@ h1{
     min-height: fit-content;
     margin: 1vw;
 }
+.filters{
+    display : 'flex';
+    justify-content : 'center';
+}
 #ticketlink:hover{
     background: white;
 }
